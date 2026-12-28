@@ -1,9 +1,4 @@
-# CCN – Tooling & Testing
+# AI – Automation – App development
 
-Isolated environment for AI, automation, and app development.
+Isolated environment for experimentation, testing, and tech-stack evaluation.
 
-Used for experimentation, testing, and tech-stack evaluation.
-
----
-
-> Intended for internal demonstrations only.
