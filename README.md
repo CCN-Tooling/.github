@@ -1,4 +1,4 @@
-# AI – Automation – App development
+# Profile
 
-Isolated environment for experimentation, testing, and tech-stack evaluation.
+See [README](profile/README.md)
 
